@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editors
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Secrets
+.env
+.env.*

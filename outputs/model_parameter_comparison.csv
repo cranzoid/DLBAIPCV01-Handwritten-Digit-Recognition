@@ -1,0 +1,18 @@
+Parameter,Chollet model,LeCun et al. (1989),This implementation
+Dataset,MNIST,USPS handwritten and printed digits,MNIST
+Dataset partition,"54,000 train; 6,000 validation; 10,000 test","9,840 train; 2,707 test","54,000 train; 6,000 validation; 10,000 test"
+Input size,28 × 28 × 1,28 × 28 input plane,28 × 28 × 1
+Architecture / number of stages,"2 convolution stages, 2 pooling stages, dropout, output","4 hidden stages (H1 to H4), plus output","2 convolution stages, 2 pooling stages, dropout, output"
+First convolution,"32 filters, 3 × 3","4 maps, 5 × 5","4 filters, 5 × 5"
+First reduction,2 × 2 max pooling,Trainable averaging and 2-to-1 subsampling,2 × 2 average pooling
+Second convolution,"64 filters, 3 × 3","12 maps, 5 × 5","12 filters, 5 × 5"
+Second reduction,2 × 2 max pooling,Trainable averaging and 2-to-1 subsampling,2 × 2 average pooling
+Activation,ReLU; softmax output,Squashing function,Tanh; tanh output
+Sparse connection or replacement,Dropout 0.5,Sparse H2-to-H3 connections,Dropout 0.25
+Output,"Softmax, 10 units",10 units,"Tanh, 10 units"
+Loss,Categorical cross-entropy,Mean squared error,Mean squared error
+Optimizer,Adam,Historical second-order backpropagation method,SGD with momentum 0.9
+Learning rate,Keras default,Not reported as a modern Keras learning rate,0.01
+Epochs / training passes,15,30 training passes,30
+Batch size,128,Not stated in modern mini-batch form,128
+Trainable parameters,34826,"2,578 independent parameters",3246
